@@ -1,0 +1,24 @@
+diff --git a/pyramid_dit/pyramid_dit_for_video_gen_pipeline.py b/pyramid_dit/pyramid_dit_for_video_gen_pipeline.py
+--- a/pyramid_dit/pyramid_dit_for_video_gen_pipeline.py
++++ b/pyramid_dit/pyramid_dit_for_video_gen_pipeline.py
+@@ -720,2 +720,3 @@ def generate_one_unit(
+         is_first_frame: bool = False,
++        callback_watcher=None,
+     ):
+@@ -725,2 +726,4 @@ def generate_one_unit(
+         for i_s in range(len(stages)):
++            if callback_watcher is not None:
++                callback_watcher.stage_idx = i_s
+             self.scheduler.set_timesteps(num_inference_steps[i_s], i_s, device=device)
+@@ -1026,2 +1029,3 @@ def generate(
+         callback: Optional[Callable[[int, int, Dict], None]] = None,
++        callback_watcher=None,
+     ):
+@@ -1152,2 +1156,3 @@ def generate(
+                     is_first_frame=True,
++                    callback_watcher=callback_watcher,
+                 )
+@@ -1197,2 +1202,3 @@ def generate(
+                     is_first_frame=False,
++                    callback_watcher=callback_watcher,
+                 )

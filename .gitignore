@@ -1,0 +1,34 @@
+# Symlinked Pyramid-Flow dependencies (install separately)
+video_vae/
+diffusion_schedulers/
+trainer_misc/
+utils.py
+pyramid_dit/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output
+output.mp4
+samples/
+*.mp4
+*.webm
+*.gif
+outputs/
+
+# Local model and experiment artifacts
+checkpoints/
+checkpoint*/
+*.ckpt
+*.safetensors
+logs/
+wandb/
+runs/
+*.log
+
+# Local environment metadata
+.env
+.venv/
+venv/
