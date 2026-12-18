@@ -1,12 +1,8 @@
 <h1 align="center">TrajeQ: Trajectory-Preserving Flow Matching Quantization for Low-Bit Video Generation</h1>
 
 <p align="center">
-  <a href="https://openreview.net/forum?id=NQMitBFYEQ">
-    <img src="https://img.shields.io/badge/ICLR-2027-111827?style=flat" alt="ICLR 2027">
-  </a>
-  <a href="https://inpyo-hong.github.io/TrajeQ_Project_Page/">
-    <img src="https://img.shields.io/badge/Project_Page-Open-black?style=flat&logo=googlechrome&logoColor=white" alt="Project Page">
-  </a>
+  <a href="https://openreview.net/forum?id=NQMitBFYEQ"><img src="https://img.shields.io/badge/ICLR-2027-111827?style=flat" alt="ICLR 2027"></a>
+  <a href="https://inpyo-hong.github.io/TrajeQ_Project_Page/"><img src="https://img.shields.io/badge/Project_Page-Open-black?style=flat&logo=googlechrome&logoColor=white" alt="Project Page"></a>
 </p>
 
 <p align="center">
